@@ -1,2 +1,17 @@
 # Javascript-Quiz-app
-A JavaScript-based quiz application designed to help you assess your understanding of various DSA topics and track your learning progress.
+A dynamic quiz application built using HTML, CSS, JavaScript, and jQuery that helps users evaluate their understanding of Data Structures and Algorithms through topic and difficulty based quizzes.
+
+## Features
+- Filter questions by topic
+- Filter by difficulty
+- Dynamic question rendering
+- Score tracking
+- Restart quiz
+- Question counter
+
+## Features Coming Soon
+- Timer
+- Progress bar
+- Shuffle questions
+- Shuffle options
+- Local storage
