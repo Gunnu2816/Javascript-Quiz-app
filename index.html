@@ -3,38 +3,46 @@
     <head>
         <meta charset="UTF-8">
         <title>AlgoMaster</title>
+        <link rel="stylesheet" href="style.css">
         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
     </head>
     <body>
         
-<h1>Welcome to AlgoMaster</h1>
-<h2> Choose one topic</h2>
-    <input type="checkbox" class="topic" value="Arrays"> <label>Arrays</label><br>
-    <input type="checkbox" class="topic" value="Linked List"> <label>Linked List</label><br>
-    <input type="checkbox" class="topic" value="Stack"> <label>Stack</label><br>
-    <input type="checkbox" class="topic" value="Queue"> <label>Queue</label><br>
-    <input type="checkbox" class="topic" value="Trees"> <label>Trees</label><br>
-    <input type="checkbox" class="topic" value="Graphs"> <label>Graphs</label><br>
-    <input type="checkbox" class="topic" value="DP"> <label>DP</label><br>
-    <input type="checkbox" class="topic" value="Binary Search"> <label>Binary Search</label><br>
-<h2>Choose Difficulty</h2>
-<input type="radio" name="difficulty" value="easy"><label>Easy</label><br>
-<input type="radio" name="difficulty" value="medium"><label>Medium</label><br>
-<input type="radio" name="difficulty" value="hard"><label>Hard</label><br>
+    <div class="container">
+        <div class="quiz-card">
+            <h1>AlgoMaster</h1>
+            <p class="subtitle">Test your DSA knowledge</p>
 
-<br>
-<hr>
+            <div class="topics">
+                <h2> Choose one topic</h2>
+                    <label><input type="checkbox" class="topic" value="Arrays">Arrays</label><br>
+                    <label><input type="checkbox" class="topic" value="Linked List">Linked List</label><br>
+                    <label><input type="checkbox" class="topic" value="Stack">Stack</label><br>
+                    <label><input type="checkbox" class="topic" value="Queue">Queue</label><br>
+                    <label><input type="checkbox" class="topic" value="Trees">Trees</label><br>
+                    <label><input type="checkbox" class="topic" value="Graphs">Graphs</label><br>
+                    <label><input type="checkbox" class="topic" value="DP">DP</label><br>
+                    <label><input type="checkbox" class="topic" value="Binary Search">Binary Search</label><br>
+            </div>
+            <div class="difficulty">
+                <h2>Choose Difficulty</h2>
+                <label><input type="radio" name="difficulty" value="easy">Easy</label><br>
+                <label><input type="radio" name="difficulty" value="medium">Medium</label><br>
+                <label><input type="radio" name="difficulty" value="hard">Hard</label><br>
+            </div>
+            <br>
+            <div class="start-section">
+                <button id="start-btn">Start Quiz</button>
+            </div>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div id="quiz-area"></div>
 
-<button id="start-btn">Start Quiz</button>
-
-<div id="quiz-area"></div>
-
-<script src="questions.js"></script>
-
-<button id="next-button">Next</button>
-
-<button id="submit-button">Submit</button>
-<button id="restart-button">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="questions.js"></script>
     </body>
 </html>
 
