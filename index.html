@@ -5,44 +5,256 @@
         <title>AlgoMaster</title>
         <link rel="stylesheet" href="style.css">
         <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
     </head>
     <body>
         
     <div class="container">
-        <div class="quiz-card">
-            <h1>AlgoMaster</h1>
-            <p class="subtitle">Test your DSA knowledge</p>
+        <div class="quiz-card"><button id="theme-toggle">🌙 </button>
+                <div class="hero">
 
-            <div class="topics">
-                <h2> Choose one topic</h2>
-                    <label><input type="checkbox" class="topic" value="Arrays">Arrays</label><br>
-                    <label><input type="checkbox" class="topic" value="Linked List">Linked List</label><br>
-                    <label><input type="checkbox" class="topic" value="Stack">Stack</label><br>
-                    <label><input type="checkbox" class="topic" value="Queue">Queue</label><br>
-                    <label><input type="checkbox" class="topic" value="Trees">Trees</label><br>
-                    <label><input type="checkbox" class="topic" value="Graphs">Graphs</label><br>
-                    <label><input type="checkbox" class="topic" value="DP">DP</label><br>
-                    <label><input type="checkbox" class="topic" value="Binary Search">Binary Search</label><br>
+                    <div class="hero-icon">
+                        <span>&lt;/&gt;</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        AlgoMaster
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        DSA Learning Platform
+                    </p>
+
+                </div>
+            <div class="selection-grid">
+                
+                <div class="topics">
+                    <h2> Choose Topics</h2>
+                        <div class="topics-grid">
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Arrays">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">📦</span>
+                                <span class="topic-name">Arrays</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Linked List">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">📚</span>
+                                <span class="topic-name">Linked List</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Stack">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">📚</span>
+                                <span class="topic-name">Stack</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Queue">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">📥</span>
+                                <span class="topic-name">Queue</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Trees">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">🌳</span>
+                                <span class="topic-name">Trees</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Graphs">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">🕸️</span>
+                                <span class="topic-name">Graphs</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="DP">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">🧩</span>
+                                <span class="topic-name">DP</span>
+                            </label>
+                            <label class="topic-card">
+                                <input type="checkbox" class="topic" value="Binary Search">
+                                <span class="check-mark">✓</span>
+                                <span class="topic-icon">🔍</span>
+                                <span class="topic-name">Binary Search</span>
+                            </label>
+                    </div>
+                </div>
+                        <div class="difficulty">
+
+                            <h2>Choose Difficulty</h2>
+
+                            <label class="difficulty-card easy">
+
+                                <input
+                                    type="radio"
+                                    name="difficulty"
+                                    value="easy"
+                                >
+
+                                <div class="difficulty-left">
+                                    <div class="difficulty-dot easy-dot"></div>
+                                    <div class="difficulty-content">
+                                        <span class="difficulty-title">
+                                            Easy
+                                        </span>
+                                        <span class="difficulty-desc">
+                                            For Beginners
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="difficulty-bars">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                            </label>
+
+                            <label class="difficulty-card medium">
+
+                                <input
+                                    type="radio"
+                                    name="difficulty"
+                                    value="medium"
+                                >
+
+                                <div class="difficulty-left">
+
+                                    <div class="difficulty-dot medium-dot"></div>
+
+                                    <div class="difficulty-content">
+
+                                        <span class="difficulty-title">
+                                            Medium
+                                        </span>
+
+                                        <span class="difficulty-desc">
+                                            For Intermediate
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="difficulty-bars">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+                            </label>
+
+                            <label class="difficulty-card hard">
+
+                                <input
+                                    type="radio"
+                                    name="difficulty"
+                                    value="hard"
+                                >
+
+                                <div class="difficulty-left">
+
+                                    <div class="difficulty-dot hard-dot"></div>
+
+                                    <div class="difficulty-content">
+
+                                        <span class="difficulty-title">
+                                            Hard
+                                        </span>
+
+                                        <span class="difficulty-desc">
+                                            For Advanced
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="difficulty-bars">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+                            </label>
+
+                        </div>
             </div>
-            <div class="difficulty">
-                <h2>Choose Difficulty</h2>
-                <label><input type="radio" name="difficulty" value="easy">Easy</label><br>
-                <label><input type="radio" name="difficulty" value="medium">Medium</label><br>
-                <label><input type="radio" name="difficulty" value="hard">Hard</label><br>
-            </div>
-            <br>
             <div class="start-section">
-                <button id="start-btn">Start Quiz</button>
+                <button id="start-btn"><span class="lightning">⚡</span>Start Quiz</button>
+            </div>
+            <div class="features">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🤖</div>
+
+                    <div>
+
+                        <h3>AI Generated Questions</h3>
+
+                        <p>Smart, relevant & updated</p>
+
+                    </div>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">📈</div>
+
+                    <div>
+
+                        <h3>Performance Insights</h3>
+
+                        <p>Track your progress</p>
+
+                    </div>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🏆</div>
+
+                    <div>
+
+                        <h3>Level Up</h3>
+
+                        <p>Challenge yourself</p>
+
+                    </div>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">&lt;/&gt;</div>
+
+                    <div>
+
+                        <h3>DSA Focused</h3>
+
+                        <p>Ace your interviews</p>
+
+                    </div>
+
+                </div>
+
             </div>
             <div class="progress-container">
                 <div id="progress-bar"></div>
             </div>
             <div id="quiz-area"></div>
-
         </div>
     </div>
-    <script src="questions.js"></script>
+    <script src="api.js"></script>
+    <script src="script.js"></script>
     </body>
 </html>
 
